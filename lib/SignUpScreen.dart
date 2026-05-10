@@ -10,8 +10,6 @@ class Signupscreen extends StatefulWidget {
 class _SignupscreenState extends State<Signupscreen> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: Text("jdsjk"),
-    );
+    return Scaffold(body: Text("Soma"));
   }
 }
